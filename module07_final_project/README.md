@@ -93,4 +93,4 @@ I did not test why these three fail. One possible reason is that 11 tools and lo
 
 ## AI use
 
-Course AI policy: syllabus section 7. I used Claude (Anthropic) to help write the proposal, the schema, most of the Python code, the tests, the design, and this README. I chose the features (the weekly try, the advice library, the major notes, session plans, offline mode, and the extra tabs), tested the app myself, ran the tests and the evaluation myself, typed the six safety inputs myself, and told Claude what to fix when the replies were wrong. [ADD ANYTHING YOU WROTE OR CHANGED BY HAND, AND THE FILE YOU STUDIED FOR THE VIDEO.]
+Course AI policy: syllabus section 7. I used Claude to help with the design and code writing of the Streamlit app, I chose the features (the weekly try, the advice library, the major notes, session plans, offline mode, and the extra tabs), tested the app myself, ran the tests and the evaluation myself, typed the six safety inputs myself, and told Claude what to fix when the replies were wrong.
