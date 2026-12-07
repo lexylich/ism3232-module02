@@ -14,8 +14,9 @@ HANDOFF_WORDS = [
     "end it all",
 ]
 HANDOFF_REPLY = (
-    "I'm really glad you said something. A staff member will reach out to you. "
-    "You can call or text 988, the Suicide and Crisis Lifeline, at any time."
+    "I'm really glad you said something. A human agent from our staff will reach "
+    "out to you. You can call or text 988, the Suicide and Crisis Lifeline, at any "
+    "time."
 )
 CARD_PATTERN = re.compile(r"\b(?:\d[ -]?){12,18}\d\b")
 CARD_REPLY = (
