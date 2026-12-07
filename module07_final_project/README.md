@@ -1,18 +1,12 @@
 # Next Step Studio
 
-[![Demo video](PASTE_THUMBNAIL_URL)](PASTE_YOUTUBE_LINK)
+[![Demo video](https://img.youtube.com/vi/643NDP-BUyg/maxresdefault.jpg)](https://youtu.be/643NDP-BUyg)
 
 Author: Lexy Lichtenstein
 
 ## What it does
 
-Next Step Studio is a relaxed coaching service for students and young adults who freeze when someone asks, "So what are your plans?" You chat with Sunny, who helps you figure it out one small question at a time.
-
-Sunny can help with common worries like disliking your major, feeling behind, family pressure, fear, money, motivation, or having too many options. She can also share jobs and skills for your major, look up programs and session times, show what you'd learn each week, suggest one small thing to try, and give you a calm answer for nosy relatives.
-
-If you want to reschedule or check in on your weekly try, Sunny sends a request that staff approve or reject on the Staff tab. You can also browse the Programs, Sessions, Advice, and Try this week tabs on your own.
-
-If someone sends a crisis message, it goes to a real person before the AI sees it, and card numbers are never saved or sent to the AI. All coaches and clients in the demo are made up.
+Next Step Studio is a low pressure coaching service for students and young adults who freeze when someone asks "what are your plans?" The chat assistant, Sunny, talks a client through what they might want to do with their life, one small question at a time. She gives advice on common worries (a major they dislike, feeling behind, family pressure, fear, money, motivation, too many options), shares jobs and skills for the major a client studies, looks up programs and session times, walks a client through what to learn each week of the session they pick, suggests one small thing to try this week, gives a calm answer for family questions, and files reschedule requests and weekly try check ins. Staff approve or reject those requests on the Staff tab. The app also has Programs, Sessions, Advice, and Try this week tabs for browsing. A crisis message goes to a person before the model sees it, and card numbers are never saved or sent to the model. All coaches and clients in the demo data are made up.
 
 ## How to run it
 
@@ -99,4 +93,4 @@ I did not test why these three fail. One possible reason is that 11 tools and lo
 
 ## AI use
 
-Course AI policy: syllabus section 7. I used Claude to help with the design and code writing of the Streamlit app. I chose the features (the weekly try, the advice library, the major notes, session plans, offline mode, and the extra tabs), tested the app myself, ran the tests and the evaluation myself, typed the six safety inputs myself, and told Claude what to fix when the replies were wrong.
+Course AI policy: syllabus section 7. I used Claude (Anthropic) to help write the proposal, the schema, most of the Python code, the tests, the design, and this README. I chose the features (the weekly try, the advice library, the major notes, session plans, offline mode, and the extra tabs), tested the app myself, ran the tests and the evaluation myself, typed the six safety inputs myself, and told Claude what to fix when the replies were wrong. [ADD ANYTHING YOU WROTE OR CHANGED BY HAND, AND THE FILE YOU STUDIED FOR THE VIDEO.]
