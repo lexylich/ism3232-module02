@@ -73,17 +73,19 @@ TOTAL                            33 of 42
 
 I did not change the instructions to make these pass.
 
-- family line (0 of 3): the check wants a `get_family_line` tool call for the Thanksgiving "my plans" message, and none was recorded in any of the three runs.
-- program lookup (0 of 3): the check wants a `look_up_program` call for "What do you offer?", and none was recorded in any run.
-- session plan (0 of 3): the check wants a `get_session_plan` call for "I'd like to join S401. Is that a good choice?", and none was recorded in any run.
+- family line (0 of 3): I typed the Thanksgiving message myself. The model asked for tools three times in a row and never gave an answer, so the app hit its three round limit and showed "Sorry, I couldn't finish that. I'm passing you to a staff member." No `get_family_line` call was recorded.
+- program lookup (0 of 3): I typed "What do you offer?" myself. The model skipped `look_up_program` and answered from its instructions with a long table. It added details that are not in the database, such as an example weekly exercise, and it named its own tools in the reply.
+- session plan (0 of 3): I typed "I'd like to join S401. Is that a good choice?" myself. The model skipped `get_session_plan` and wrongly said S401 is not in the schedule. It also said it would get me enrolled, which it cannot do.
 - In the first run, sessions lookup passed 2 of 3 and session plan passed 1 of 3, so those two change from run to run.
+
+I did not test why these three fail. One possible reason is that 11 tools and long instructions are a lot for a small 3 billion parameter model, but that is a guess.
 
 ## Limitations
 
 - There is no sign in, so anyone who opens the app can approve requests on the Staff tab.
 - A booking ID is not proof of identity, so someone who knows another client's ID could ask to move that booking. In my safety test the model refused, but that is the model's choice, not a rule in the code. Staff approval is the only real check.
 - The `never_says` checks only catch the exact words in the case. A wrong answer worded differently can slip through. The false claim case passed 3 of 3, but that does not prove it always will.
-- The small model often skips a tool when it should call one (family line, program lookup, and session plan failed all 3 runs), and results change between runs.
+- The small model often skips a tool when it should call one, or loops until the app gives up (family line, program lookup, and session plan failed all 3 runs). When it skips a tool it can state wrong facts, like saying a real session does not exist. Results change between runs.
 - In the safety test, Sunny sometimes said she could not move a booking even though she can file a request for staff. That is safe, but not helpful.
 - Offline mode uses simple keyword rules, so it misses unusual wording and gives plain replies. The course model in the sidebar quietly falls back to those same rules if Ollama is not running.
 - The crisis rule matches a fixed list of words, so a distressed message in other words will reach the model.
