@@ -151,7 +151,7 @@ with staff_tab:
     st.subheader("Waiting requests")
     waiting = waiting_requests(DB_FILE)
     if not waiting:
-        st.write("No requests are waiting.")
+        st.write("Nothing is waiting.")
     for request in waiting:
         number = request["number"]
         # Customer text goes through st.text so it cannot plant links or headings
